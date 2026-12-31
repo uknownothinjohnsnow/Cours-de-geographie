@@ -26,9 +26,6 @@ Initiation au commentaire de paysages
 
 ## CHAPITRE 2: Mobilités et transports
 
-Séance 1: Introduction. Migrations, accessibilité, inclusivité, hebdomadaire, mobilité internationale, possibilité. 
-Devoirs pour la séance prochaine: Sujet de Khôlle à préparer ; " La France, terre d'immigration?"
-
 
 
 ### Glossaire 

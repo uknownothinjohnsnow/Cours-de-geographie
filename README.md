@@ -14,7 +14,7 @@ Je propose des cours de français, d'anglais, d'espagnol et de géographie.
 ## Séance 1: Chapitre introductif
 [< Séance 1>](<https://github.com/uknownothinjohnsnow/s1.git>)
 
-## Séance 2: Chapitre 1; Géomorphologie dynamique et climat
+## Chapitre 1; Géomorphologie dynamique et climat
 
 [<Séance 2>](<https://github.com/uknownothinjohnsnow/S2.git>)
 Introduction à la géomorphologie
@@ -22,6 +22,14 @@ I- L'érosion par l'eau solide et liquide
 II- L'érosion éolienne
 
 Initiation au commentaire de paysages
+
+
+## CHAPITRE 2: Mobilités et transports
+
+Séance 1: Introduction. Migrations, accessibilité, inclusivité, hebdomadaire, mobilité internationale, possibilité. 
+Devoirs pour la séance prochaine: Sujet de Khôlle à préparer ; " La France, terre d'immigration?"
+
+
 
 ### Glossaire 
 
